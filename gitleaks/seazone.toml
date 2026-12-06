@@ -982,8 +982,8 @@ regexes = [
   '''(?i)(?:x{3,}|\*{3,}|\.{3,}|your[_-]|sua[_-]|seu[_-]|change[_-]?me|replace[_-]?me|insert[_-]|placeholder|example|exemplo|dummy|fake)''',
 ]
 [[rules.allowlists]]
-description = "valor sem dígito é nome de campo ou texto, não chave"
-regexes = ['''(?-i)^[A-Za-z_/.\-]+$''', '''(?-i)^[^@\s]+@[^@\s]+\.[a-z]{2,}(?:\.[a-z]{2})?$''', '''(?-i)^[a-z0-9]*[_:.-][a-z0-9_:.-]*$''']
+description = "valor sem dígito é nome de campo ou texto, não chave (também com dois-pontos, ex.: 'tarefa-windows:Alfa')"
+regexes = ['''(?-i)^[A-Za-z_/.:\-]+$''', '''(?-i)^[^@\s]+@[^@\s]+\.[a-z]{2,}(?:\.[a-z]{2})?$''', '''(?-i)^[a-z0-9]*[_:.-][a-z0-9_:.-]*$''']
 [[rules.allowlists]]
 description = "dentro de pasta/arquivo de teste"
 paths = ['''(?i)(?:^|/)(?:tests?|__tests__|__fixtures__|spec|specs|fixtures?|mocks?|e2e|cypress|playwright)/|\.(?:test|spec)\.[cm]?[jt]sx?$|(?:^|/)test_[^/]*\.py$|_test\.(?:py|go)$|(?:^|/)conftest\.py$''']
