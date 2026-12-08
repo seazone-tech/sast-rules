@@ -1,3 +1,6 @@
 # Repositorios autorizados a introduzir ou alterar jobs com runs-on macos-* ou windows-*.
 # Um repositorio por linha no formato owner/repo (ex.: seazone-tech/meu-app-desktop).
 # Governado por @seazone-tech/sre (CODEOWNERS). Nasce vazio por decisao de FinOps.
+
+# seazone-tech/sia-core: workflows ci-lint-tests.yml, eval.yml e semantic-version.yml usam ternario vars.CI_RUNNER em runs-on (chave de rollback documentada nos cabecalhos dos workflows; resolve para ubuntu-latest/ubuntu-slim/[self-hosted, seazone-aws], sempre Linux). Decisao de seguranca 08/12: allowlist pelo Chico via orch-lead/dev-build.
+seazone-tech/sia-core
